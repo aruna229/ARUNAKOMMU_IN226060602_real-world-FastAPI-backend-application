@@ -1,0 +1,6 @@
+fastapi==0.115.0
+uvicorn==0.30.0
+pydantic==2.6.4
+sqlalchemy==2.0.29       # if you use a database
+databases==0.9.0         # async DB support
+python-multipart==0.0.9  # if you handle file uploads
